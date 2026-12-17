@@ -29,10 +29,10 @@ GPU varsa (CUDA) `torch` otomatik olarak GPU kullanır; yoksa CPU'da çalışır
 
 ## Çalıştırma
 
-Model dosyaları (`yolov8n.pt`, `yolov8s.pt`) repoda bulunur. Eksik bir model olursa Ultralytics otomatik indirir.
+Model dosyaları (`yolov8n.pt`, `yolov8s.pt`) repoda tutulmaz; ilk çalıştırmada Ultralytics otomatik indirir.
 
 ```powershell
-cd takip
+cd uav_tracker
 python uav_tracker.py
 ```
 
@@ -122,4 +122,4 @@ Kamerayla elle test için: `python uav_tracker.py` ile çalıştırıp TAB, L, Z
 
 ## Lisans
 
-Belirtilmemiştir.
+Kod [MIT](../LICENSE) lisanslıdır. Ultralytics YOLO ayrı bir bağımlılıktır ve kendi lisansına (AGPL-3.0) tabidir.
