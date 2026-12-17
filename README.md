@@ -1,6 +1,6 @@
 # computer-vision-demos
 
-[![tests](https://github.com/EmirhanSaral1903/computer-vision-demos/actions/workflows/tests.yml/badge.svg)](https://github.com/EmirhanSaral1903/computer-vision-demos/actions/workflows/tests.yml)
+[![tests](https://github.com/EmirhanSaral1903/hand_tracking/actions/workflows/tests.yml/badge.svg)](https://github.com/EmirhanSaral1903/hand_tracking/actions/workflows/tests.yml)
 
 Webcam ile çalışan gerçek zamanlı görüntü işleme projeleri. Her klasörün kendi README'si vardır ve tek başına çalışır.
 

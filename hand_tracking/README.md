@@ -1,6 +1,6 @@
 # hand_tracking
 
-[![tests](https://github.com/EmirhanSaral1903/computer-vision-demos/actions/workflows/tests.yml/badge.svg)](https://github.com/EmirhanSaral1903/computer-vision-demos/actions/workflows/tests.yml)
+[![tests](https://github.com/EmirhanSaral1903/hand_tracking/actions/workflows/tests.yml/badge.svg)](https://github.com/EmirhanSaral1903/hand_tracking/actions/workflows/tests.yml)
 
 Webcam ile gerçek zamanlı el takibi: görsel efektler, havada yazı, enerji topu, balon oyunu ve elle fare kontrolü (OpenCV + MediaPipe Tasks API).
 
